@@ -22,6 +22,8 @@ Perplexity CEO Aravind Srinivas said in a LinkedIn post on Monday that the AI se
 
 ## Recent editions
 
+<!-- LAST-RUN: 2026-12-15T09:55+08:00 -->
+
 <!-- INDEX:START -->
 | Date | Status | Stories | Edition |
 |------|--------|---------|---------|
