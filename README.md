@@ -7,7 +7,17 @@ If a day has fewer than 8 strong stories, nothing is sent. The stories are held 
 ## Latest edition
 
 <!-- LATEST:START -->
-_No edition yet._
+**Tuesday, 15 December 2026 (TEST)** · 1 story · [open the edition](digests/2026-12/2026-12-15-test-digest.md)
+
+#### 1. 💸 Perplexity says it has raised new funding at a $35 billion valuation, with Nvidia taking part
+
+Perplexity CEO Aravind Srinivas said in a LinkedIn post on Monday that the AI search company recently closed a round at a $35 billion valuation, with substantial backing from Nvidia. TechCrunch reports that he did not disclose the size of the round, and that the previous round was $200 million at a $20 billion valuation in September 2025.
+
+*(2 minute read)* · [Read more](https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/) · Source: TechCrunch
+
+---
+
+*That's your digest for 15 December 2026. See you tomorrow.*
 <!-- LATEST:END -->
 
 ## Recent editions
@@ -15,6 +25,7 @@ _No edition yet._
 <!-- INDEX:START -->
 | Date | Status | Stories | Edition |
 |------|--------|---------|---------|
+| 2026-12-15 | 🧪 Test | 1 | [read](digests/2026-12/2026-12-15-test-digest.md) |
 <!-- INDEX:END -->
 
 ## Repo layout
