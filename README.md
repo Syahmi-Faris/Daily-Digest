@@ -54,7 +54,7 @@ flowchart TD
 2. **Crawl.** The run searches each topic separately and gathers 20-30 candidate stories inside the window.
 3. **Verify.** Every link must be a primary or highly authoritative source, such as the company's own announcement, a regulator, a paper, or original reporting from an established outlet. Newsletters, aggregators, social posts and rumour sites are not allowed. Each page is opened to confirm it is the real article, was published inside the window, and supports what the summary says.
 4. **Hold or send.** If there are fewer than 8 good stories, the run holds them in `pending.md` instead of sending a thin edition. After 2 held days in a row, it sends whatever it has.
-5. **Write and save.** A sent edition has 8-12 stories (up to 15 when catching up), each with a headline, a 1-2 sentence neutral summary, a reading time and a source link. It is saved to `digests/YYYY-MM/`, and the status table, counters and `LAST-RUN` marker in this README are updated.
+5. **Write and save.** A sent edition has 8-12 stories (up to 15 on Mondays, which cover the weekend, and when catching up after held days), each with a headline, a 1-2 sentence neutral summary, a reading time and a source link. It is saved to `digests/YYYY-MM/`, and the status table, counters and `LAST-RUN` marker in this README are updated.
 6. **Email.** The run emails the edition through Gmail, applies a "Tech Digest" label, and keeps it out of the inbox so a daily email does not clutter it.
 
 ## How it was tested

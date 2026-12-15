@@ -68,7 +68,7 @@ One or two sentences (three at most): the core takeaway, neutral, in your own wo
 
 *That's your digest for 16 December 2026. See you tomorrow.*
 ```
-8-12 stories (up to 15 on a catch-up edition), most important first. Emoji tags: 🚀 Big Tech / product launch, 🤖 AI and ML, 💸 startups and business, 🔒 security, privacy and cyberattacks, 🛠️ dev tools and programming, 🔬 science and future tech, 📊 data and analytics, ⚡ emerging trends. Mark regional stories with the region in brackets after the headline. Tone: neutral, professional, like a sharp engineer explaining to peers; no hype, speculation, editorializing or clickbait. Never copy article text. Whole edition scannable in about 5 minutes.
+8-12 stories Tuesday to Friday; up to 15 on Monday (its window covers the weekend) and on catch-up editions that include held stories. Most important first. Emoji tags: 🚀 Big Tech / product launch, 🤖 AI and ML, 💸 startups and business, 🔒 security, privacy and cyberattacks, 🛠️ dev tools and programming, 🔬 science and future tech, 📊 data and analytics, ⚡ emerging trends. Mark regional stories with the region in brackets after the headline. Tone: neutral, professional, like a sharp engineer explaining to peers; no hype, speculation, editorializing or clickbait. Never copy article text. Whole edition scannable in about 5 minutes.
 
 ## 7. Save to GitHub
 1. Write the edition to digests/YYYY-MM/YYYY-MM-DD-digest.md.
