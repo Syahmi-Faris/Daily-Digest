@@ -9,14 +9,15 @@ Each run collects fresh news, checks every source, and sends a digest only when 
 ## Recent editions
 
 <!-- STATS:START -->
-**Last run:** none yet · **Editions sent:** 0 · **Stories sent:** 0 · **Days held:** 0
+**Last run:** 2026-12-16 09:55 · **Editions sent:** 1 · **Stories sent:** 12 · **Days held:** 0
 <!-- STATS:END -->
 
-<!-- LAST-RUN: 2026-12-15T09:55+08:00 -->
+<!-- LAST-RUN: 2026-12-16T09:55+08:00 -->
 
 <!-- INDEX:START -->
 | Date | Status | Stories | Edition |
 |------|--------|---------|---------|
+| 2026-12-16 | ✅ Sent | 12 | [read](digests/2026-12/2026-12-16-digest.md) |
 <!-- INDEX:END -->
 
 **Status key:** ✅ Sent · ⏸ Held (stories saved in `pending.md` for the next edition) · 🧪 Test run. The table shows the newest 30 runs; the full archive is in `digests/`.
