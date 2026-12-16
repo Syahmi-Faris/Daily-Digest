@@ -95,4 +95,4 @@ You need a Claude account with scheduled tasks, a GitHub account, and (optionall
 
 ## Licence
 
-Released under the [MIT Licence](LICENSE). In short: you may use, copy and adapt this project, including for your own digest, as long as you keep the copyright notice and give credit.
+Released under the [MIT Licence](../LICENSE). In short: you may use, copy and adapt this project, including for your own digest, as long as you keep the copyright notice and give credit.
