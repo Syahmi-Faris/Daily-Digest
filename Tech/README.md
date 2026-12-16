@@ -17,6 +17,7 @@ Each run collects fresh news, checks every source, and sends a digest only when 
 <!-- INDEX:START -->
 | Date | Status | Stories | Edition |
 |------|--------|---------|---------|
+| 2026-12-16 | 🧪 Test | 1 | [read](digests/2026-12/2026-12-16-test-digest.md) |
 | 2026-12-16 | ✅ Sent | 12 | [read](digests/2026-12/2026-12-16-digest.md) |
 <!-- INDEX:END -->
 
