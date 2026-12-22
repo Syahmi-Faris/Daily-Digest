@@ -1,7 +1,7 @@
 # Pending stories
 
 Held days in a row: 1
-Last held date: 2026-12-21
+Last held date: 2026-12-22
 
 Stories held over from thin days. The daily run reads this file, merges these stories into the next edition, and resets the file after a digest is sent.
 
