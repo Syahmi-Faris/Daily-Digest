@@ -9,7 +9,7 @@ Each run collects fresh news, checks every source, and sends a digest only when 
 ## Recent editions
 
 <!-- STATS:START -->
-**Last run:** 2026-12-29 09:55 · **Editions sent:** 6 · **Stories sent:** 77 · **Days held:** 3
+**Last run:** 2026-12-30 09:55 · **Editions sent:** 6 · **Stories sent:** 77 · **Days held:** 4
 <!-- STATS:END -->
 
 <!-- LAST-RUN: 2026-12-29T09:55+08:00 -->
@@ -17,6 +17,7 @@ Each run collects fresh news, checks every source, and sends a digest only when 
 <!-- INDEX:START -->
 | Date | Status | Stories | Edition |
 |------|--------|---------|---------|
+| 2026-12-30 | ⏸ Held | 0 saved | – |
 | 2026-12-29 | ⏸ Held | 0 saved | – |
 | 2026-12-28 | ✅ Sent | 14 | [read](digests/2026-12/2026-12-28-digest.md) |
 | 2026-12-24 | ✅ Sent | 12 | [read](digests/2026-12/2026-12-24-digest.md) |
